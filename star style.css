@@ -1,0 +1,122 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family:"Cal Sans", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  line-height: 1.6;
+  background-color: #151515;
+  color: #eae7e7;
+  padding: 20px;
+}
+
+.tagesschrift-regular {
+  font-family: "Tagesschrift", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.barra-navegacion{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background-color:#5F92BF;
+color:#f4df58;
+padding:1rem;
+position:sticky;
+top:0;
+}
+.barra-navegacion {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 1000;
+  font-style: normal;
+}
+
+#logo{
+  font-family:"Oswald", system-ui;
+}
+
+.enlaces{
+display:flex;
+gap: 1rem;
+list-style:none;
+text-decoration:none;
+
+}
+
+/* Layout Helpers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  .tagesschrift-regular {
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }  
+  font-weight: 600;
+  color:#b81365;
+}
+
+/* Links */
+a {
+  color:#DECC54;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover, .btn:hover {
+  background-color: #0056b3;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Forms */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+}
+
+
